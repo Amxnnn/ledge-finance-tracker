@@ -19,13 +19,16 @@ A fast, lightweight terminal-based personal finance tracker built in Rust. Recor
 ## Screenshots
 
 ### Main Interface
-[Insert Image Here]
+<img width="1519" height="758" alt="image" src="https://github.com/user-attachments/assets/60c076ee-9411-4c57-97cf-94a61cd95c05" />
+
 
 ### Statistics & Overview
-[Insert Image Here]
+<img width="1519" height="758" alt="image" src="https://github.com/user-attachments/assets/6cf24ce7-80f6-4b2c-8ab4-32fdefb3d37d" />
+
 
 ### Budget Setup
-[Insert Image Here]
+<img width="1519" height="758" alt="image" src="https://github.com/user-attachments/assets/5c4d7c08-ffd4-4b46-bbe2-102317b317ca" />
+
 
 ## Installation
 
